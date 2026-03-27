@@ -17,6 +17,10 @@ public class ProdutoX {
 
     @Override
     public String toString() {
-        return "ProdutoX{nome='" + nome + "', valor=" + valor + "}";
+        final StringBuilder sb = new StringBuilder("ProdutoX{");
+        sb.append("nome='").append(nome).append('\'');
+        sb.append(", valor=").append(valor);
+        sb.append('}');
+        return sb.toString();
     }
 }

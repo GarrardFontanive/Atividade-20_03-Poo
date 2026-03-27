@@ -29,6 +29,12 @@ public class Produto<T> {
 
     @Override
     public String toString() {
-        return "Produto{id=" + id + ", valor=" + valor + ", dataFabricacao='" + dataFabricacao + "', dataVencimento='" + dataVencimento + "'}";
+        final StringBuilder sb = new StringBuilder("Produto{");
+        sb.append("id=").append(id);
+        sb.append(", valor=").append(valor);
+        sb.append(", dataFabricacao='").append(dataFabricacao).append('\'');
+        sb.append(", dataVencimento='").append(dataVencimento).append('\'');
+        sb.append('}');
+        return sb.toString();
     }
 }

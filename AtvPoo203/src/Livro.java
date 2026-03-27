@@ -12,6 +12,9 @@ public class Livro extends ProdutoX {
 
     @Override
     public String toString() {
-        return "Livro{nome='" + getNome() + "', valor=" + getValor() + ", autor='" + autor + "'}";
+        final StringBuilder sb = new StringBuilder("Livro{");
+        sb.append("autor='").append(autor).append('\'');
+        sb.append('}');
+        return sb.toString();
     }
 }

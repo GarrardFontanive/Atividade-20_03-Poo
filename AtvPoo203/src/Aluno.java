@@ -17,6 +17,10 @@ public class Aluno {
 
     @Override
     public String toString() {
-        return "Aluno{nome='" + nome + "', idade=" + idade + "}";
+        final StringBuilder sb = new StringBuilder("Aluno{");
+        sb.append("nome='").append(nome).append('\'');
+        sb.append(", idade=").append(idade);
+        sb.append('}');
+        return sb.toString();
     }
 }

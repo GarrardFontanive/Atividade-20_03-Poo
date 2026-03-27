@@ -17,6 +17,10 @@ public class ChaveValor<T> {
 
     @Override
     public String toString() {
-        return "ChaveValor{chave='" + chave + "', valor=" + valor + "}";
+        final StringBuilder sb = new StringBuilder("ChaveValor{");
+        sb.append("chave='").append(chave).append('\'');
+        sb.append(", valor=").append(valor);
+        sb.append('}');
+        return sb.toString();
     }
 }
